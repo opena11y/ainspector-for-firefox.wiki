@@ -23,7 +23,7 @@ number of rules in this category/associated with this WCAG guideline with corres
 header abbreviations: V: Violations, etc.
 data cells: Number of rules with corresponding results; Number of elements with corresponding results
 
-### Summary and Category Views
+### Summary and Category/Guideline Views
 
 * Title: Summary or Category/Guideline Results Legend
 * Content:
