@@ -25,15 +25,15 @@ data cells: Number of rules with corresponding results; Number of elements with 
 
 ### Summary and Category Views
 
-Title: Rule Results Legend
-Content:
-    Rule Result Types: V: Violation, W: Warning, etc.
-    Data cells: Number of rules with corresponding result type
+* Title: Rule Results Legend
+* Content:
+    * Rule Result Types: V: Violation, W: Warning, etc.
+    * Data cells: Number of rules with corresponding result type
 
 ### Rule Results View (currently called Element Results)
 
-Title: Element Results Legend
-Content:
-    Element Result Types: V: Violation, W: Warning, etc.
-    Data cells: Number of elements with corresponding result type
+* Title: Element Results Legend
+* Content:
+    * Element Result Types: V: Violation, W: Warning, etc.
+    * Data cells: Number of elements with corresponding result type
 
