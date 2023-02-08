@@ -1,11 +1,11 @@
 Feedback on dev/info-icon updates:
 
-Interactive:
+## Interactive
 
 * One suggested change: make the icon a toggle so that when the dialog is open, you can click on it to close it (and vice versa).
 * Could have an 'X' at the top right corner that also closes the dialog.
 
-Dialog Box:
+## Dialog Box
 
 * Simply the dialog: only need the first two columns; button takes you to 'Concepts and Terms' page (use same label)
 * Label the dialog either Rule Results Legend or Element Results Legend
