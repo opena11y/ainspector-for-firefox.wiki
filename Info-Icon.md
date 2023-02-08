@@ -11,7 +11,7 @@ Feedback on dev/info-icon updates:
 * Label the dialog either Rule Results Legend or Element Results Legend
 * Add information about numbers: For Summary and Category/Guideline Views: Number of rules with corresponding results; and for Rule Result View: Number of elements with corresponding results for selected rule
 
-View Labels
+## View Labels
 
 * Summary: All Rules
 * XXX Rules, e.g., Landmarks Rules, 1.1 Text Alternatives Rules (or Category: Landmarks; Guideline: 1.1 Text Alternatives)
