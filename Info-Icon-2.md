@@ -33,7 +33,7 @@ Numerical Results
 --------
 ## View labels
 
-* Change title of third-level view to 'Rule Results' (add 's' to Result)
+* Change title of third-level view's table to 'Rule Results' (add 's' to Result)
 
 ## Styling of Dialog Box
 
