@@ -30,11 +30,10 @@ Element Result Types
 Numerical Results
 * Number of target elements with corresponding element result type
 
+--------
 ## View labels
 
 * Change title of third-level view to 'Rule Results' (add 's' to Result)
-
----------
 
 ## Styling of Dialog Box
 
