@@ -7,26 +7,26 @@ Evaluation Results Legend (same as title for both dialogs)
 Evaluation Results Legend
 
 Rule Result Types
-V:   Violation
-W:   Warning
-MC:  Manual Check
-P:   Passed
-N/A: Not Applicable
+* V:   Violation
+* W:   Warning
+* MC:  Manual Check
+* P:   Passed
+* N/A: Not Applicable
 
 Numerical Results
-Number of rules with corresponding rule result type
+* Number of rules with corresponding rule result type
 
 ## Dialog Box: Rule Results View
 
 Evaluation Results Legend
 
 Element Result Types
-V:   Violation
-W:   Warning
-MC:  Manual Check
-P:   Passed
-H:   Hidden
+* V:   Violation
+* W:   Warning
+* MC:  Manual Check
+* P:   Passed
+* H:   Hidden
 
 Numerical Results
-Number of target elements with corresponding element result type
+* Number of target elements with corresponding element result type
 
