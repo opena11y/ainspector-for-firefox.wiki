@@ -43,4 +43,4 @@ Numerical Results
 * Result Types table: do not need alternating gray/white backgrounds
 * Border color: same as table border
 * Border radius: same as tabs in Summary view
-* X icon should be stylized (not the letter X)
+* X icon should be stylized (not the letter X): try Unicode character
