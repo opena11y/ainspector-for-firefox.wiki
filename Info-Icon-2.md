@@ -1,4 +1,4 @@
-## Info Icon Tooltip:
+## Info Icon Tooltip
 
 Evaluation Results Legend (same as title for both dialogs)
 
