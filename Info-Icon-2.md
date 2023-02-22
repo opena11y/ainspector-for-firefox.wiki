@@ -44,3 +44,23 @@ Numerical Results
 * Border color: same as table border
 * Border radius: same as tabs in Summary view
 * X icon should be stylized (not the letter X): try Unicode character
+
+--------
+22 Feb. 2023
+
+## Content/Labeling Updates
+
+### Content following 'Numerical Results' headings
+
+* Number of rules with corresponding result type
+  (remove the word 'rule' before 'result type'; remove period)
+
+* Number of target elements with corresponding result type
+  (remove the word 'element' before 'result type'; remove period)
+
+## Styling Updates
+
+* Change font for abbreviations to exactly match the results tables and table headers.
+* Add slightly more vertical spacing below the subheadings in dialog boxes (done)
+* Better layout for buttons in the info dialog (done)
+
