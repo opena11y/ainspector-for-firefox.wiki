@@ -19,4 +19,4 @@ As a side note - having both terms "Evaluation Results Legend" (hover/tooltip) a
 
 This approach also clearly separates "evaluation" (the entire activity) from "Rules" - the criteria used in the evaluation.
 
-## Response
+## Discusion
