@@ -18,3 +18,5 @@ There's tons of space for a legend on laptop/desktop versions. (I have no idea h
 As a side note - having both terms "Evaluation Results Legend" (hover/tooltip) and also "Rule Result Type" (heading) is a little confusing and bit redundant. I suspect you pulled this info from elsewhere - again, a great short-term fix. In the next round, perhaps pick one term and use that? I personally prefer "Rule Result Types" (or even just "Rules Legend" or "Rules") as being clearer and more consistent as "rules" is used in several other places on the same window in the same general geographic area.
 
 This approach also clearly separates "evaluation" (the entire activity) from "Rules" - the criteria used in the evaluation.
+
+## Response
